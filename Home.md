@@ -1,1 +1,1 @@
-Welcome to the laburguesa wiki!
+Hola pibe
